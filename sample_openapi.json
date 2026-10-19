@@ -1,0 +1,26 @@
+
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "API-Sentinel Test API",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/v1/products": {
+      "get": {
+        "summary": "List products"
+      }
+    },
+    "/api/v1/billing/{id}": {
+      "get": {
+        "summary": "Get billing record"
+      }
+    },
+    "/api/v1/old-users": {
+      "get": {
+        "deprecated": true,
+        "summary": "Deprecated users endpoint"
+      }
+    }
+  }
+}
