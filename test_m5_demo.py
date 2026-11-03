@@ -40,3 +40,7 @@ for i in range(6):
 print('\n>>> TEST 5: Valid Admin Endpoint Access (admin_01)')
 admin_pkt = {'src_ip': '192.168.1.200', 'user_id': 'admin_01', 'endpoint': '/api/v1/admin/users', 'method': 'GET'}
 print(json.dumps(engine.analyze_request(admin_pkt, inventory_status='VERIFIED'), indent=2))
+
+print('\n>>> TEST 6: Unauthorized Order Access Attempt (BOLA on order_501)')
+order_pkt = {'src_ip': '192.168.1.88', 'user_id': 'user_102', 'endpoint': '/api/v1/orders/order_501', 'method': 'GET'}
+print(json.dumps(engine.analyze_request(order_pkt, inventory_status='VERIFIED'), indent=2))
