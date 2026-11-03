@@ -37,3 +37,6 @@ for i in range(6):
     if i == 5:
         print("Result on 6th rapid request:")
         print(json.dumps(res, indent=2))
+print('\n>>> TEST 5: Valid Admin Endpoint Access (admin_01)')
+admin_pkt = {'src_ip': '192.168.1.200', 'user_id': 'admin_01', 'endpoint': '/api/v1/admin/users', 'method': 'GET'}
+print(json.dumps(engine.analyze_request(admin_pkt, inventory_status='VERIFIED'), indent=2))
