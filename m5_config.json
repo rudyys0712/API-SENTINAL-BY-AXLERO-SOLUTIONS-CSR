@@ -1,0 +1,12 @@
+{
+  "module": "M5_Behavioral_Security_Engine",
+  "rate_limiting": {
+    "max_requests": 5,
+    "window_seconds": 5.0
+  },
+  "ebpf_daemon": {
+    "url": "http://127.0.0.1:9000/block",
+    "cli_fallback": false
+  },
+  "protected_roles": ["admin", "customer"]
+}
