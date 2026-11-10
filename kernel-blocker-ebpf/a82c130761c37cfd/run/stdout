@@ -1,0 +1,1 @@
+cargo:rerun-if-changed=/home/rocky/.cargo/bin/bpf-linker
