@@ -1,1 +1,1 @@
-"""M7 Target Sandbox, Red Team & Demo Package."""
+﻿"""M7 Target Sandbox Package."""
