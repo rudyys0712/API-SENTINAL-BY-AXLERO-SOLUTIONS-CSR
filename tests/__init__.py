@@ -1,1 +1,0 @@
-# M3 tests package
